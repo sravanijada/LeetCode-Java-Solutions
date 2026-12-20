@@ -1,2 +1,20 @@
 # LeetCode-Java-Solutions
 My Java Coding Practice
+
+# LeetCode Java Solutions
+
+## About
+I am a beginner learning Java
+and solving LeetCode problems.
+
+## Language
+- Java
+
+## Problems Solved
+
+| No. | Problem | Difficulty |
+|---|---|---|
+| 2235 | Add Two Integers | Easy |
+
+## Goal
+Practice Java and improve problem-solving skills.
