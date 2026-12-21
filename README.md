@@ -16,5 +16,6 @@ and solving LeetCode problems.
 |---|---|---|
 | 2235 | Add Two Integers | Easy |
 | 1 | Two Sum | Easy |
+| 9 | Palindrome Number | Easy |
 ## Goal
 Practice Java and improve problem-solving skills.
