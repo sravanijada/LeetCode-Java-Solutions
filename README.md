@@ -15,6 +15,6 @@ and solving LeetCode problems.
 | No. | Problem | Difficulty |
 |---|---|---|
 | 2235 | Add Two Integers | Easy |
-
+| 1 | Two Sum | Easy |
 ## Goal
 Practice Java and improve problem-solving skills.
