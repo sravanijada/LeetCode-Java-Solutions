@@ -19,5 +19,6 @@ and solving LeetCode problems.
 | 9 | Palindrome Number | Easy |
 | 13 | Roman to integer | Easy |
 | 20 | Valid Parentheses | Easy |
+| 14 | Longest Common Prefix | Easy |
 ## Goal
 Practice Java and improve problem-solving skills.
