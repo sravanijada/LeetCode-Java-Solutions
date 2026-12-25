@@ -18,5 +18,6 @@ and solving LeetCode problems.
 | 1 | Two Sum | Easy |
 | 9 | Palindrome Number | Easy |
 | 13 | Roman to integer | Easy |
+| 20 | Valid Parentheses | Easy |
 ## Goal
 Practice Java and improve problem-solving skills.
